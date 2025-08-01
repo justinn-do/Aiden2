@@ -1,0 +1,20 @@
+body{
+    width:100%;
+    height: auto;
+}
+
+.container{
+    text-align:center;
+    padding:5%;
+   background-color: aqua;
+   height: 100vh;
+}
+
+.container h1{
+    font-size: 62px;
+    font-family: Impact;
+}
+
+.container p{
+    font-size: 40px;
+}
